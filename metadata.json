@@ -1,0 +1,6 @@
+{
+  "name": "Lamora VPN",
+  "description": "Lamora VPN — فیلترشکن شیشه‌ای و هوشمند با پشتیبانی از OpenVPN و V2Ray، تست خودکار بهترین سرور و ویجت‌های متنوع قابل شخصی‌سازی. ساخته شده توسط آریوبرزن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
